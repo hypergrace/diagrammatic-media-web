@@ -9,7 +9,12 @@ date: 2026-11-01
 projecttags: "custom-pcbs,synthesizers,c++,parametric-design,digital-fabrication,responsive-media,generative-sound,installation,speculative-design,process-philosophy"
 ---
 
-To be shown November 2026 at [Voltaje Art and Technology Salon](https://voltaje.co/) in Bogota, Colombia.
+{% include "auto-gallery.njk" %}
+Photo documentation by Daniel Gomez.
+
+## Exhibitions
+
+[Voltaje Art and Technology Salon](https://voltaje.co/). Bogota, Colombia. November 2026.
 
 ## Materials
 
@@ -35,7 +40,3 @@ In _The Medium is the Massage_, media theorist Marshall McLuhan includes several
 Whitehead concludes his final book Adventures of Ideas (1933) with guiding principles for society: truth, beauty, adventure, and peace. His conceptualizations refuse pollyannish simplicity; they are not naive, stable, or Platonic ideas. Instead, they are ever transforming horizons that demand an intentional and consistent navigation. Equal parts philosophy, science, and religion, Whitehead’s work has been taken up by practitioners and scholars of religion as Process Theology.
 
 In _Sigil 002_ I am interested in the reciprocal nature of these concepts. Beauty is the universe’s ultimate aim, interrelating components of appearance and reality. Beauty is more fundamental than truth, which merely speaks to a correspondence of appearance to reality. Truth may be ugly, neutral, or evil, but it is key in promoting beauty.
-
-{% include "auto-gallery.njk" %}
-
-Photos are early documentation.
