@@ -17,32 +17,46 @@ permalink: /news/
 </nav>
 
 <span id="now"></span> -->
-# GRACE NEWS 
+
+# GRACE NEWS
+
+## WINTER / SPRING 2027
+
+Re-designing hardware/software ecosystem of CCAM's Estuary synthesizers for a more public re-launch Summer 2027.
+
+Re-designing my Intro to Creative Coding course for a 40-seat all online section in the UIC New Media Area.
+
+Playing a gig as [HYPERGRACE](/projects/performance/hypergrace) (live electronics + analog synthesis) at Public Space One in Iowa City. April 9.
+
+Featuring [Thomas DeFrantz / SLIPPAGE](https://communication.northwestern.edu/faculty/thomas-f-defrantz.html) at [Swirls + Twirls](/projects/curation-organization/twirls-and-swirls) as part of my curatorial residency at Elastic Arts. March 31.
+
+Traveling to Des Moines, Iowa to run a two-day workshop with the Estuary synthesizers with the Iowa State University [MFAs in Graphic Design](https://www.design.iastate.edu/academics/graduate-programs/master-of-fine-arts-in-graphic-design/) Studio where students will create their own visual scores to perform with the synthesizer systems. January.
 
 ## FALL 2026
 
-Hosting a [public workshop at Public Space One in Iowa City](https://www.publicspaceone.com/events/making-electricity-musical-with-modular-synthesis) with the Estuary Eurorack system I developed for CCAM. November. 
+Wrote and won a two-year CityArts grant (2026-27) to support general operating costs for CCAM from the city of Chicago (DCASE). December.
 
-Received a Mitchell Foundation Grant in support of exhibiting [Sigil 002](./projects/installation-visual-art/sigil-002/). November.  
+Hosting a [public workshop at Public Space One in Iowa City](https://www.publicspaceone.com/events/making-electricity-musical-with-modular-synthesis) with the Estuary Eurorack system I developed for CCAM. November.
 
-Traveling to Bogota, Colombia to show a new work, [Sigil 002](./projects/installation-visual-art/sigil-002/) and perform as [HYPERGRACE](./projects/performance/hypergrace/) at [Voltaje Art and Technology Salon](https://voltaje.co/el-salon/). November. 
+Received a Mitchell Foundation Grant in support of exhibiting [Sigil 002](./projects/installation-visual-art/sigil-002/). November.
+
+Traveling to Bogota, Colombia to show a new work, [Sigil 002](./projects/installation-visual-art/sigil-002/) and perform as [HYPERGRACE](./projects/performance/hypergrace/) at [Voltaje Art and Technology Salon](https://voltaje.co/el-salon/). November.
 
 Organizing [Processing Community Day](https://ccam.world/programs/26-10-processing-day/) in Chicago with Maddie Brucker and Cassie Tarakajian. Developing a collaborative workshop on the past, present, and future of art, technology, and culture in Chicago. October.
 
-CCAM School / ALAMANAC's workshop series continues through the Fall with offerings from Zoe Butler, SF-based group CODEMOVES, and Digital Maroonage.
+CCAM School / ALAMANAC's workshop series continues through the Fall with offerings from Zoe Butler, SF-based group CODEMOVES, Claire Fleming, and Maddie Brucker.
 
 Teaching: an MFA seminar in Chaos Theory, Cybernetics, and Process Philosophy: [Chaosmotic Systems](https://practices.digital/saic/mfa5010).
 
-Teaching: a BFA studio [Introduction to Interactive Sound](https://practices.digital/uic/art151-interactive-sound) for performance and installation with MaxMSP.  
+Teaching: a BFA studio [Introduction to Interactive Sound](https://practices.digital/uic/art151-interactive-sound) for performance and installation with MaxMSP.
 
 ## SUMMER 2026
 
-Debuted a work-in-progress live desktop performance lecture [Spectral Truths](./projects/performance/spectral-truths/) with percussionist Avreayl Ra as part of Night School at Elastic Arts. July. 
+Debuted a work-in-progress live desktop performance lecture [Spectral Truths](./projects/performance/spectral-truths/) with percussionist Avreayl Ra as part of Night School at Elastic Arts. July.
 
-Tabled for CCAM at the [Experimental Garage Sale](https://ess.org/event/experimental-garage-sale-2026/) at the Experimental Sound Studio. July. 
+Tabled for CCAM at the [Experimental Garage Sale](https://ess.org/event/experimental-garage-sale-2026/) at the Experimental Sound Studio. July.
 
 I'm travelling to Detroit for the [2026 MDW Summit](https://mdw.art/summit), an intentional gathering of artist-run projects across the Midwest on behalf of [CCAM](https://ccam.world). June.
-
 
 ## SPRING 2026
 
@@ -58,7 +72,9 @@ I am traveling to Indiana University Bloomington as an invited guest respondent 
 I'm performing live, real-time spatialized experimental computer music as HYPERGRACE in March at Elastic Arts at the [CLEAT SERIES](https://elasticarts.org/cleat) on 16 channel bespoke sound system. March.
 
 ---
+
 <span id="fall-2025"></span>
+
 ## Fall 2025 / Winter 2026
 
 I'm performing live experimental computer music as HYPERGRACE among 20 performance artists at THRESHOLD, a durational Solstice performance art event curated by Claire Fleming Staples at ALMANAC, a budding project space in Humboldt Park. December.
