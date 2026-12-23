@@ -15,6 +15,11 @@ module.exports = function (eleventyConfig) {
   // eleventyConfig.addPlugin(clean);
   eleventyConfig.addPassthroughCopy("*.pdf");
   eleventyConfig.addPassthroughCopy("src/assets");
+  // Eleventy 3's template globbing skips filenames containing parentheses
+  // (e.g. "z (1).jpg"), so copy project images explicitly.
+  eleventyConfig.addPassthroughCopy("src/projects", {
+    filter: ["**/*.{jpg,jpeg,JPG,JPEG,png,PNG,webp,svg}"],
+  });
   eleventyConfig.setTemplateFormats([
     // Templates:
     "html",
@@ -22,10 +27,6 @@ module.exports = function (eleventyConfig) {
     "md",
     // Static Assets:
     "css",
-    "jpeg",
-    "jpg",
-    "png",
-    "svg",
     "woff",
     "woff2",
   ]);
